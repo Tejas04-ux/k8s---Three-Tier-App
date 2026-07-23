@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: persistentVolume
+metadata:
+  name: mongo-pv 
+  namespace: three-tier 
+spec:
+  capacity: 
+    storage: 1Gi
+  volumeMode: filesystem
+  accessModes: 
+     - ReadWriteOnce 
+  hostpath: 
+     path: /data/db
+    

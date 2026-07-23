@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: service
+metadata:
+   name: api
+   namespace: three-tier
+spec:
+  ports:
+   - port: 3500
+     protocol: TCP 
+  type: clusterIP
+  selector: 
+    role: api     
